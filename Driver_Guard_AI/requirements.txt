@@ -1,0 +1,10 @@
+streamlit
+mediapipe
+opencv-python-headless
+numpy<2
+streamlit-webrtc
+av
+streamlit-autorefresh
+pandas
+plotly
+supabase
