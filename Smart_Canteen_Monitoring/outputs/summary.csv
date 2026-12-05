@@ -1,0 +1,6 @@
+Metric,Value
+Unique tracked IDs (estimate),25.0
+Maximum queue length,3.0
+Average queue length,1.72
+Average queue-zone dwell (seconds),1.27
+Frames sampled,98.0
