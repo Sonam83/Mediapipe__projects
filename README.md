@@ -1,5 +1,7 @@
 Mediapipe Material : https://docs.google.com/document/d/16VoLM6f4qHBXqY680EWDrV8LPPUBUuIlrfyrWgSXrRw/edit?usp=sharing
 
+Class room activity : https://docs.google.com/document/d/1HGG8Hvf-5fUc0D7Py2EDOTF8M6vj1NPxcW_TI3JOSXw/edit?usp=sharing
+
 Home physiotherapy documentation link : https://docs.google.com/document/d/1vF4Zr6M7kke6cm1AE5sUbh9aAelq5UA7Tl0lEXVBPd8/edit?usp=sharing
 
 modified - https://docs.google.com/document/d/1NiKbfsQ1djTcoWKjXMXMgfKfqn9FGMjt/edit?usp=sharing&ouid=101134510008170889481&rtpof=true&sd=true
